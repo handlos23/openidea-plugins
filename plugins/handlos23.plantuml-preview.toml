@@ -1,0 +1,6 @@
+repository = "https://github.com/handlos23/openidea-plantuml-preview"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/handlos23/openidea-plantuml-preview/releases/download/v0.1.0/handlos23.plantuml-preview-0.1.0.oiplugin"
+sha256 = "cb9bff3fd59e00525283c437753e187af330e233fd379cbcd73adcc492a56254"
