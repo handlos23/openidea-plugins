@@ -3,4 +3,4 @@ repository = "https://github.com/handlos23/openidea-entity-generator"
 [[versions]]
 version = "0.1.0"
 package = "https://github.com/handlos23/openidea-entity-generator/releases/download/v0.1.0/handlos23.entity-generator-0.1.0.oiplugin"
-sha256 = "4fe976208073ced1bc3194830a5a31f8fd07eecf4e1d038aba35c8e68b63cb24"
+sha256 = "1ba4b3d1394441dce330eea01e8ae106cdfdbc38434b8fbcc6bd6cd3f5385182"
